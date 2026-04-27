@@ -1,0 +1,6 @@
+{
+  "name": "EverAfter Wedding",
+  "description": "An ethereal wedding styling platform featuring a natural-toned aesthetic and AI-powered bridal recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Recommendations", "Visual Inspiration Galleries"]
+}
